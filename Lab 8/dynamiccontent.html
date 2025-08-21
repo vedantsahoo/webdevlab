@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dynamic Content with Fetch</title>
+  <style>
+    body {
+      background-color: #e6f7ff;
+      font-family: Verdana, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+    #data {
+      font-size: 20px;
+      color: #006699;
+      margin-top: 20px;
+    }
+    p {
+      font-size: 18px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <h1>Dynamic Content Update</h1>
+  <p>The content below updates every 5 seconds using <code>Fetch API</code>.</p>
+  <div id="data">Loading...</div>
+
+</body>
+  <script>
+    async function loadData() {
+      try {
+        // Fetching random advice API
+        let response = await fetch("https://api.adviceslip.com/advice");
+        let data = await response.json();
+        document.getElementById("data").innerText = data.slip.advice;
+      } catch (error) {
+        document.getElementById("data").innerText = "Error loading data.";
+      }
+    }
+
+    // Load immediately and refresh every 5 seconds
+    loadData();
+    setInterval(loadData, 5000);
+  </script>
+</html>

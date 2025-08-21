@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Auto Refresh Example</title>
+  <style>
+    body {
+      background-color: #f0f8ff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+    p {
+      font-size: 18px;
+      color: #333;
+    }
+    a {
+      color: blue;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+    <h1>Auto Refresh Example</h1>
+    <p>This page refreshes every 5 seconds using <code>setInterval()</code>.</p>
+
+</body>
+<script>
+    // Refresh page every 5 seconds
+    setInterval(() => {
+      location.reload();
+    }, 5000);
+</script>
+</html>

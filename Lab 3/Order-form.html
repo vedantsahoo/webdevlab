@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Order Form</title>
+</head>
+<body>
+    <form>
+        <h1>Restaurant Order Form</h1>
+        <label for="name">Name:</label>
+        <input type="text" name="name" placeholder="Enter your name" required>
+        <br><br>
+        <label for="email">Email:</label>
+        <input type="email" name="email" placeholder="Enter your email" required>
+        <br><br>
+        <label for="phone">Phone:</label>
+        <input type="tel" name="phone"  required pattern="[0-9]{10}" placeholder="Enter 10-digit Phone number" required>
+        <br><br>
+        <label>Meal Preference:</label>
+        <input type="radio" name="meal" value="veg" required> Veg
+        <input type="radio" name="meal" value="nonveg"> Non-Veg
+        <br><br>
+        <label>Choose Your Snack:</label>
+        <ul>
+        <li><label for="Pizza">Pizza</label><input type="checkbox" name="food" value="Pizza"></li>
+        <li><label for="Burger">Burger</label><input type="checkbox" name="food" value="Burger"></li>
+        <li><label for="Pasta">Pasta</label><input type="checkbox" name="food" value="Pasta"></li>
+        <li><label for="Sandwich">Sandwich</label><input type="checkbox" name="food" value="Sandwich"></li>
+        </ul>
+        <label>Extras:</label>
+        <input type="checkbox" name="extra" value="cheese"> Extra Cheese
+        <input type="checkbox" name="extra" value="sauce"> Sauces
+        <input type="checkbox" name="extra" value="fries"> Fries
+        <br><br>
+        <label>Choose a Drink:</label>
+        <select name="drink" required>
+            <option value="">--Select Drink--</option>
+            <option value="tea">Tea</option>
+            <option value="coffee">Coffee</option>
+            <option value="juice">Juice</option>
+            <option value="soda">Soft Drink</option>
+        </select>
+        <br><br>
+        <button type="submit" class="submit-btn">Place Order</button>
+    </form>
+</body>
+</html>
